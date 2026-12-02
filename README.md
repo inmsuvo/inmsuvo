@@ -21,28 +21,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
----
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [**your-friend**](https://github.com/inmsuvo/your-friend) | Personal AI agent app for Android with a live animated character |
-| [**PlayTube**](https://github.com/inmsuvo/PlayTube) | Android app built with Kotlin and Jetpack Compose, with a liquid glass UI |
-| [**LocalLLM**](https://github.com/inmsuvo/LocalLLM) | Run an open-source LLM on-device inside an Android background service |
-| [**FreeDeepsek**](https://github.com/inmsuvo/FreeDeepsek) | Exposes DeepSeek web as a local OpenAI-compatible API |
-| [**chitralipi**](https://github.com/inmsuvo/chitralipi) | Open-source image-to-text-string format and library, C++ core |
-
----
-
-## 🌱 Currently Building
-
-- 🤖 AI agents and tools for Android
-- 🎨 Liquid glass UI apps with Kotlin and Jetpack Compose
-- 🤝 Telegram bots and mini apps
-
----
-
 <p align="center">
   💬 Got an idea or want to collaborate? Message me on <a href="https://t.me/inmsuvo">Telegram</a>.
 </p>
