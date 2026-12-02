@@ -35,12 +35,11 @@
 
 ---
 
-## 📊 GitHub Stats
+## 🌱 Currently Building
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=inmsuvo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inmsuvo&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
+- 🤖 AI agents and tools for Android
+- 🎨 Liquid glass UI apps with Kotlin and Jetpack Compose
+- 🤝 Telegram bots and mini apps
 
 ---
 
