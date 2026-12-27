@@ -6,7 +6,8 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const LOGIN = 'inmsuvo';
 const W = 840;
-const C = {
+const A = JSON.parse(readFileSync(new URL('avatar.json', import.meta.url), 'utf8'));
+const DEFAULT_THEME = {
   bg: '#0C1024',
   line: '#1E2747',
   text: '#E6EDFF',
@@ -18,7 +19,9 @@ const C = {
   b100: '#D6E2FF',
   b700: '#273C8D',
   empty: '#161D3A',
+  ramp: ['#22357F', '#2C47A8', '#3D5FD6', '#5D80F2', '#7E9BF6', '#98B2FA', '#BED0FE', '#E6EDFF'],
 };
+const C = { ...DEFAULT_THEME, ...(A.theme || {}) };
 const FONT = `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`;
 const PINS = ['your-friend', 'PlayTube', 'apk-fortify', 'LocalLLM', 'chitralipi', 'PrismRec'];
 
@@ -96,11 +99,10 @@ const q = `query($login:String!){user(login:$login){name bio location createdAt
 const u = JSON.parse(execFileSync('gh', ['api', 'graphql', '-f', `query=${q}`, '-F', `login=${LOGIN}`], { encoding: 'utf8' })).data.user;
 const repos = u.repositories.nodes;
 
-// 1. Header: photo redrawn as small blue pixels from avatar.json
-const A = JSON.parse(readFileSync(new URL('avatar.json', import.meta.url), 'utf8'));
+// 1. Header: photo redrawn as small themed pixels from avatar.json
 const cell = 210 / A.n, dot = (cell - 0.45).toFixed(2), paths = Array(A.levels).fill('');
 A.rows.forEach((row, y) => [...row].forEach((v, x) => { if (v !== '0') paths[v - 1] += `M${(28 + x * cell).toFixed(2)} ${(28 + y * cell).toFixed(2)}h${dot}v${dot}h-${dot}z`; }));
-const ramp = ['#22357F', '#2C47A8', '#3D5FD6', '#5D80F2', '#7E9BF6', '#98B2FA', '#BED0FE', '#E6EDFF'];
+const ramp = C.ramp || DEFAULT_THEME.ramp;
 const photo = paths.map((d, i) => d ? `<path class="in" style="animation-delay:${(0.1 + i * 0.08).toFixed(2)}s" fill="${ramp[Math.round((i * (ramp.length - 1)) / (A.levels - 1))]}" d="${d}"/>` : '').join('');
 save('header', svg(266, `
 ${photo}

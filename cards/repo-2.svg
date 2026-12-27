@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <style>.pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) 0.38s forwards}@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.pop{animation:none;opacity:1}}</style><g class="pop">
-<rect x=".5" y=".5" width="409" height="149" rx="12" fill="#0C1024" stroke="#1E2747"/><rect x="22" y="22" width="4" height="18" fill="#5D80F2"/>
-<text x="34" y="36" font-size="15" font-weight="700" fill="#E6EDFF">PlayTube</text><text x="22" y="66" font-size="12.5" fill="#8C97B8">Android app built with Kotlin and Jetpack</text><text x="22" y="85" font-size="12.5" fill="#8C97B8">Compose, with a liquid glass UI</text>
-<circle cx="27" cy="127" r="5" fill="#5D80F2"/><text x="38" y="131" font-size="12" fill="#98B2FA">Kotlin</text><text x="388" y="131" font-size="12" text-anchor="end" fill="#8C97B8">★ 1</text></g></svg>
+<rect x=".5" y=".5" width="409" height="149" rx="12" fill="#190B0B" stroke="#442223"/><rect x="22" y="22" width="4" height="18" fill="#E64C52"/>
+<text x="34" y="36" font-size="15" font-weight="700" fill="#F8EDED">PlayTube</text><text x="22" y="66" font-size="12.5" fill="#B99294">Android app built with Kotlin and Jetpack</text><text x="22" y="85" font-size="12.5" fill="#B99294">Compose, with a liquid glass UI</text>
+<circle cx="27" cy="127" r="5" fill="#E64C52"/><text x="38" y="131" font-size="12" fill="#EB9EA1">Kotlin</text><text x="388" y="131" font-size="12" text-anchor="end" fill="#B99294">★ 1</text></g></svg>

@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="338" viewBox="0 0 840 338" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <style>
-.t{fill:#E6EDFF}.d{fill:#8C97B8}.b{fill:#5D80F2}.l{fill:#98B2FA}
+.t{fill:#F8EDED}.d{fill:#B99294}.b{fill:#E64C52}.l{fill:#EB9EA1}
 .in{opacity:0;animation:in .5s ease forwards}@keyframes in{to{opacity:1}}
 .sl{opacity:0;animation:sl .5s ease forwards}@keyframes sl{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
 .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.3,1.6,.5,1) forwards}@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.in,.sl,.pop,.cur,.grow{animation:none!important;opacity:1!important;transform:none!important}}
 </style>
-<rect x=".5" y=".5" width="839" height="337" rx="12" fill="#0C1024" stroke="#1E2747"/>
-<rect x="28" y="28" width="10" height="10" fill="#5D80F2"/><text x="46" y="38" font-size="15" font-weight="700" class="t">about</text><text x="100" y="38" font-size="13" class="d">git log --graph --oneline</text>
-<path d="M44 68V302" stroke="#273C8D" stroke-width="2"/><g class="sl" style="animation-delay:0.20s"><circle cx="44" cy="68" r="5" fill="#5D80F2" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="72" font-size="13"><tspan fill="#5D80F2">2777833</tspan>  <tspan fill="#98B2FA">(HEAD → main) </tspan><tspan class="t">feat: unshield, on-device APK analysis &amp; local MITM suite</tspan></text><text x="812" y="72" font-size="12" text-anchor="end" class="d">2026-12-19</text></g>
-<g class="sl" style="animation-delay:0.32s"><circle cx="44" cy="94" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="98" font-size="13"><tspan fill="#5D80F2">2df4027</tspan>  <tspan class="t">feat: PrismRec, 1080p60 recorder with C++ cursor physics</tspan></text><text x="812" y="98" font-size="12" text-anchor="end" class="d">2026-12-14</text></g>
-<g class="sl" style="animation-delay:0.44s"><circle cx="44" cy="120" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="124" font-size="13"><tspan fill="#5D80F2">9b529f0</tspan>  <tspan class="t">feat: apk-fortify, native C++ APK protector &amp; REPACK studio</tspan></text><text x="812" y="124" font-size="12" text-anchor="end" class="d">2026-12-03</text></g>
-<g class="sl" style="animation-delay:0.56s"><circle cx="44" cy="146" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="150" font-size="13"><tspan fill="#5D80F2">f44b7c1</tspan>  <tspan class="t">feat: PlayTube, Kotlin &amp; Compose app with liquid glass UI</tspan></text><text x="812" y="150" font-size="12" text-anchor="end" class="d">2026-11-30</text></g>
-<g class="sl" style="animation-delay:0.68s"><circle cx="44" cy="172" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="176" font-size="13"><tspan fill="#5D80F2">33cdd61</tspan>  <tspan class="t">feat: FreeGemini, local OpenAI-compatible Gemini web API</tspan></text><text x="812" y="176" font-size="12" text-anchor="end" class="d">2026-11-04</text></g>
-<g class="sl" style="animation-delay:0.80s"><circle cx="44" cy="198" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="202" font-size="13"><tspan fill="#5D80F2">0c1d4b0</tspan>  <tspan class="t">feat: chitralipi, image-to-text format &amp; C++ core library</tspan></text><text x="812" y="202" font-size="12" text-anchor="end" class="d">2026-10-31</text></g>
-<g class="sl" style="animation-delay:0.92s"><circle cx="44" cy="224" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="228" font-size="13"><tspan fill="#5D80F2">c05275c</tspan>  <tspan class="t">feat: FreeDeepsek, local OpenAI-compatible DeepSeek API</tspan></text><text x="812" y="228" font-size="12" text-anchor="end" class="d">2026-10-30</text></g>
-<g class="sl" style="animation-delay:1.04s"><circle cx="44" cy="250" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="254" font-size="13"><tspan fill="#5D80F2">c57427c</tspan>  <tspan class="t">feat: your-friend, Android AI agent with animated character</tspan></text><text x="812" y="254" font-size="12" text-anchor="end" class="d">2026-10-23</text></g>
-<g class="sl" style="animation-delay:1.16s"><circle cx="44" cy="276" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="280" font-size="13"><tspan fill="#5D80F2">980873e</tspan>  <tspan class="t">feat: LocalLLM, on-device LLM in an Android background service</tspan></text><text x="812" y="280" font-size="12" text-anchor="end" class="d">2026-10-22</text></g>
-<g class="sl" style="animation-delay:1.28s"><circle cx="44" cy="302" r="5" fill="#0C1024" stroke="#5D80F2" stroke-width="2"/>
-<text x="62" y="306" font-size="13"><tspan fill="#5D80F2">c19a5ab</tspan>  <tspan class="t">init: joined GitHub, building from my phone, India</tspan></text><text x="812" y="306" font-size="12" text-anchor="end" class="d">2025-05-19</text></g></svg>
+<rect x=".5" y=".5" width="839" height="337" rx="12" fill="#190B0B" stroke="#442223"/>
+<rect x="28" y="28" width="10" height="10" fill="#E64C52"/><text x="46" y="38" font-size="15" font-weight="700" class="t">about</text><text x="100" y="38" font-size="13" class="d">git log --graph --oneline</text>
+<path d="M44 68V302" stroke="#792529" stroke-width="2"/><g class="sl" style="animation-delay:0.20s"><circle cx="44" cy="68" r="5" fill="#E64C52" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="72" font-size="13"><tspan fill="#E64C52">2777833</tspan>  <tspan fill="#EB9EA1">(HEAD → main) </tspan><tspan class="t">feat: unshield, on-device APK analysis &amp; local MITM suite</tspan></text><text x="812" y="72" font-size="12" text-anchor="end" class="d">2026-12-19</text></g>
+<g class="sl" style="animation-delay:0.32s"><circle cx="44" cy="94" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="98" font-size="13"><tspan fill="#E64C52">2df4027</tspan>  <tspan class="t">feat: PrismRec, 1080p60 recorder with C++ cursor physics</tspan></text><text x="812" y="98" font-size="12" text-anchor="end" class="d">2026-12-14</text></g>
+<g class="sl" style="animation-delay:0.44s"><circle cx="44" cy="120" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="124" font-size="13"><tspan fill="#E64C52">9b529f0</tspan>  <tspan class="t">feat: apk-fortify, native C++ APK protector &amp; REPACK studio</tspan></text><text x="812" y="124" font-size="12" text-anchor="end" class="d">2026-12-03</text></g>
+<g class="sl" style="animation-delay:0.56s"><circle cx="44" cy="146" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="150" font-size="13"><tspan fill="#E64C52">f44b7c1</tspan>  <tspan class="t">feat: PlayTube, Kotlin &amp; Compose app with liquid glass UI</tspan></text><text x="812" y="150" font-size="12" text-anchor="end" class="d">2026-11-30</text></g>
+<g class="sl" style="animation-delay:0.68s"><circle cx="44" cy="172" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="176" font-size="13"><tspan fill="#E64C52">33cdd61</tspan>  <tspan class="t">feat: FreeGemini, local OpenAI-compatible Gemini web API</tspan></text><text x="812" y="176" font-size="12" text-anchor="end" class="d">2026-11-04</text></g>
+<g class="sl" style="animation-delay:0.80s"><circle cx="44" cy="198" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="202" font-size="13"><tspan fill="#E64C52">0c1d4b0</tspan>  <tspan class="t">feat: chitralipi, image-to-text format &amp; C++ core library</tspan></text><text x="812" y="202" font-size="12" text-anchor="end" class="d">2026-10-31</text></g>
+<g class="sl" style="animation-delay:0.92s"><circle cx="44" cy="224" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="228" font-size="13"><tspan fill="#E64C52">c05275c</tspan>  <tspan class="t">feat: FreeDeepsek, local OpenAI-compatible DeepSeek API</tspan></text><text x="812" y="228" font-size="12" text-anchor="end" class="d">2026-10-30</text></g>
+<g class="sl" style="animation-delay:1.04s"><circle cx="44" cy="250" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="254" font-size="13"><tspan fill="#E64C52">c57427c</tspan>  <tspan class="t">feat: your-friend, Android AI agent with animated character</tspan></text><text x="812" y="254" font-size="12" text-anchor="end" class="d">2026-10-23</text></g>
+<g class="sl" style="animation-delay:1.16s"><circle cx="44" cy="276" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="280" font-size="13"><tspan fill="#E64C52">980873e</tspan>  <tspan class="t">feat: LocalLLM, on-device LLM in an Android background service</tspan></text><text x="812" y="280" font-size="12" text-anchor="end" class="d">2026-10-22</text></g>
+<g class="sl" style="animation-delay:1.28s"><circle cx="44" cy="302" r="5" fill="#190B0B" stroke="#E64C52" stroke-width="2"/>
+<text x="62" y="306" font-size="13"><tspan fill="#E64C52">c19a5ab</tspan>  <tspan class="t">init: joined GitHub, building from my phone, India</tspan></text><text x="812" y="306" font-size="12" text-anchor="end" class="d">2025-05-19</text></g></svg>
